@@ -1,0 +1,11 @@
+node_modules/
+.env
+_private/
+*.zip
+
+# Only the runs reported in BENCHMARKS.md are kept
+results/*
+!results/evening.md
+!results/evening.json
+!results/final.md
+!results/final.json

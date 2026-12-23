@@ -1,0 +1,25 @@
+{
+  "name": "swiftdesk",
+  "version": "1.0.0",
+  "description": "Low-latency computer-use agent: perception, inference and execution run concurrently",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "check": "node src/check.js",
+    "tune": "node src/tune.js",
+    "bench": "node bench/run.js",
+    "bench:mock": "node bench/run.js --model=mock"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "ws": "^8.23.4"
+  }
+}

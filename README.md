@@ -57,4 +57,5 @@ It controls your real mouse and keyboard, and sends screenshots to Google's Gemi
 | `src/env/desktop.js` | Real mouse and keyboard |
 | `public/` | Screen capture, voice, status window |
 | `ARCHITECTURE.md` | How it works and why |
+| `BENCHMARKS.md` | Results and findings |
 | `bench/` | Test page, 5 tasks, runner, report |

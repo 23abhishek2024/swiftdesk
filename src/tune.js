@@ -47,5 +47,7 @@ for (let round = 0; round < ROUNDS; round++) {
 console.log('');
 for (const [level, times] of Object.entries(results)) {
   const sorted = times.sort((a, b) => a - b);
-  if (sorted.length) console.log(`${level.padEnd(6)} fastest ${sorted[0].toFixed(0)} ms, middle ${sorted[Math.floor((sorted.length - 1) / 2)].toFixed(0)} ms, slowest ${sorted.at(-1).toFixed(0)} ms, correct ${hits[level]}/${sorted.length}`);
+  const half = sorted.length / 2;
+  const median = (sorted[Math.floor(half)] + sorted[Math.ceil(half) - 1]) / 2;
+  if (sorted.length) console.log(`${level.padEnd(6)} fastest ${sorted[0].toFixed(0)} ms, median ${median.toFixed(0)} ms, slowest ${sorted.at(-1).toFixed(0)} ms, correct ${hits[level]}/${sorted.length}`);
 }

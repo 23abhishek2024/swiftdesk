@@ -24,7 +24,7 @@ npm start
 3. Keep the SwiftDesk window at the right edge of the screen, not covered.
 4. Speak, for example "open notepad and type hello".
 
-**To stop:** say "stop", press the Stop button, or push the mouse into the top-left corner of the screen.
+**To stop a task:** say "stop", or push the mouse into the top-left corner of the screen. **To end listening and screen sharing:** press the Stop button.
 
 It controls your real mouse and keyboard, and sends screenshots to Google's Gemini API while a task is running. Close anything private first. It works on the main monitor only.
 

@@ -134,7 +134,12 @@ $('start').onclick = async () => {
     log(err.name === 'NotAllowedError' ? 'Screen sharing was cancelled.' : err.message);
   }
 };
-$('stop').onclick = () => send({ type: 'stop' });
+// Ends everything: the task, listening and screen sharing.
+// (Saying "stop" only cancels the task, so you can give the next one.)
+$('stop').onclick = () => {
+  send({ type: 'stop' });
+  end('Stopped. Click the green button to start again.');
+};
 let typed = 0;
 $('form').onsubmit = (e) => {
   e.preventDefault();
